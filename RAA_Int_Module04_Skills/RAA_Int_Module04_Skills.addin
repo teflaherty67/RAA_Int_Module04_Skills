@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Text>RAA_Int_Module04_Skills - Command 1</Text>
+    <Description>Some description</Description>
+    <Assembly>RAA_Int_Module04_Skills\RAA_Int_Module04_Skills.dll</Assembly>
+    <FullClassName>RAA_Int_Module04_Skills.Command1</FullClassName>
+    <ClientId>bb2a307c-4f46-4a8d-aa9a-f132b6af89bb</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>RAA_Int_Module04_Skills - Command 2</Text>
+    <Description>Some description</Description>
+    <Assembly>RAA_Int_Module04_Skills\RAA_Int_Module04_Skills.dll</Assembly>
+    <FullClassName>RAA_Int_Module04_Skills.Command2</FullClassName>
+    <ClientId>7c88c12e-9de4-4ae7-8ebe-fbffe2707b67</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+  <AddIn Type="Application">
+    <Name>RAA_Int_Module04_Skills</Name>
+    <Assembly>RAA_Int_Module04_Skills\RAA_Int_Module04_Skills.dll</Assembly>
+    <FullClassName>RAA_Int_Module04_Skills.App</FullClassName>
+    <ClientId>bd188014-9de4-4db3-9e29-aeedae2a7ab0</ClientId>
+    <VendorId>com.YOUR COMPANY NAME</VendorId>
+    <VendorDescription>YOUR COMPANY NAME, YOUR COMPANY URL</VendorDescription>
+  </AddIn>
+</RevitAddIns>
